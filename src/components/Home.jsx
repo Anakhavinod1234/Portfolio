@@ -22,7 +22,7 @@ function Home() {
 
               <img
                 className="w-24 h-24 rounded-full object-cover border-4 border-cyan-400 shadow-[0_0_30px_rgba(34,211,238,0.6)] hover:scale-105 transition duration-500"
-                src="/image.jpeg"
+                src="/image/image.jpeg"
                 alt="Anakha"
               />
 
