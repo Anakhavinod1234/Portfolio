@@ -2,17 +2,18 @@ import React from "react";
 
 function Contact() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-[#070b14] via-[#0f172a] to-[#111827] flex items-center justify-center px-6">
+    // മറ്റ് പേജുകൾക്ക് മാച്ചായ പുതിയ കളർ തീം: Rich Dark Purple/Violet ഗ്രേഡിയന്റ്
+    <div className="min-h-screen bg-gradient-to-br from-[#0f0c20] via-[#151032] to-[#241442] flex items-center justify-center px-6">
       
       {/* Contact Card */}
       <section className="relative w-full max-w-lg p-10 rounded-[30px] bg-white/5 backdrop-blur-2xl border border-white/10 shadow-2xl overflow-hidden group">
         
-        {/* Background Glow Effects */}
-        <div className="absolute -top-24 -left-24 w-72 h-72 bg-cyan-500/20 rounded-full blur-3xl"></div>
-        <div className="absolute -bottom-24 -right-24 w-72 h-72 bg-purple-500/20 rounded-full blur-3xl"></div>
+        {/* Background Glow Effects - പുതിയ പർപ്പിൾ/പിങ്ക് തീമിൽ */}
+        <div className="absolute -top-24 -left-24 w-72 h-72 bg-fuchsia-500/10 rounded-full blur-3xl"></div>
+        <div className="absolute -bottom-24 -right-24 w-72 h-72 bg-violet-500/10 rounded-full blur-3xl"></div>
 
-        {/* Heading */}
-        <h2 className="relative text-4xl font-extrabold text-center text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-400 mb-12 tracking-wide">
+        {/* Heading - Fuchsia to Violet Gradient */}
+        <h2 className="relative text-4xl font-extrabold text-center text-transparent bg-clip-text bg-gradient-to-r from-fuchsia-300 to-violet-300 mb-12 tracking-wide">
           Contact Me
         </h2>
 
@@ -21,11 +22,11 @@ function Contact() {
 
           {/* Email */}
           <a
-            href="mailto:aneeshaanila56@gmail.com"
-            className="group flex items-center justify-between bg-white/5 border border-cyan-400/20 hover:border-cyan-400/50 px-6 py-5 rounded-2xl transition-all duration-500 hover:scale-105"
+            href="mailto:anakhakarthu0508@gmail.com"
+            className="group flex items-center justify-between bg-white/5 border border-fuchsia-500/20 hover:border-fuchsia-500/50 px-6 py-5 rounded-2xl transition-all duration-500 hover:scale-105"
           >
             <div>
-              <p className="text-sm uppercase tracking-[0.2em] text-cyan-300">
+              <p className="text-sm uppercase tracking-[0.2em] text-fuchsia-300">
                 Email
               </p>
 
@@ -34,7 +35,8 @@ function Contact() {
               </p>
             </div>
 
-            <div className="w-12 h-12 rounded-full bg-cyan-400/10 flex items-center justify-center text-cyan-300 text-xl group-hover:rotate-12 transition duration-500">
+            {/* Email Icon - Fuchsia Theme */}
+            <div className="w-12 h-12 rounded-full bg-fuchsia-500/10 flex items-center justify-center text-fuchsia-300 text-xl group-hover:rotate-12 transition duration-500">
               ✉
             </div>
           </a>
@@ -42,10 +44,10 @@ function Contact() {
           {/* Phone */}
           <a
             href="tel:7736349557"
-            className="group flex items-center justify-between bg-white/5 border border-purple-400/20 hover:border-purple-400/50 px-6 py-5 rounded-2xl transition-all duration-500 hover:scale-105"
+            className="group flex items-center justify-between bg-white/5 border border-violet-500/20 hover:border-violet-500/50 px-6 py-5 rounded-2xl transition-all duration-500 hover:scale-105"
           >
             <div>
-              <p className="text-sm uppercase tracking-[0.2em] text-purple-300">
+              <p className="text-sm uppercase tracking-[0.2em] text-violet-300">
                 Phone
               </p>
 
@@ -54,14 +56,15 @@ function Contact() {
               </p>
             </div>
 
-            <div className="w-12 h-12 rounded-full bg-purple-400/10 flex items-center justify-center text-purple-300 text-xl group-hover:-rotate-12 transition duration-500">
+            {/* Phone Icon - Violet Theme */}
+            <div className="w-12 h-12 rounded-full bg-violet-500/10 flex items-center justify-center text-violet-300 text-xl group-hover:-rotate-12 transition duration-500">
               ☎
             </div>
           </a>
         </div>
 
-        {/* Decorative Bottom Line */}
-        <div className="relative mt-10 mx-auto w-28 h-1 rounded-full bg-gradient-to-r from-cyan-400 to-purple-500"></div>
+        {/* Decorative Bottom Line - Fuchsia to Violet */}
+        <div className="relative mt-10 mx-auto w-28 h-1 rounded-full bg-gradient-to-r from-fuchsia-400 to-violet-500"></div>
       </section>
     </div>
   );

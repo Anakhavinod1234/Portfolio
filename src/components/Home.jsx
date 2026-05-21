@@ -2,66 +2,57 @@ import React from "react";
 
 function Home() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-black via-[#0f172a] to-[#1e293b] text-white overflow-hidden relative">
+    // പുതിയ കളർ തീം: Rich Dark Purple/Indigo ഗ്രേഡിയന്റ്
+    <div className="w-screen h-screen max-h-screen bg-gradient-to-br from-[#0f0c20] via-[#151032] to-[#241442] text-white overflow-hidden relative flex items-center justify-center p-6">
 
-      {/* Background Glow */}
-      <div className="absolute top-0 left-0 w-80 h-80 bg-pink-500 opacity-20 blur-3xl rounded-full"></div>
+      {/* ബാക്ക്ഗ്രൗണ്ടിൽ പുതിയ തീമിന് ഇണങ്ങുന്ന മനോഹരമായ സോഫ്റ്റ് ലൈറ്റ് ഗ്ലോ (Pink & Violet) */}
+      <div className="absolute top-[10%] left-[10%] w-96 h-96 bg-fuchsia-500 opacity-15 blur-3xl rounded-full pointer-events-none"></div>
+      <div className="absolute bottom-[10%] right-[10%] w-96 h-96 bg-violet-400 opacity-20 blur-3xl rounded-full pointer-events-none"></div>
 
-      <div className="absolute bottom-0 right-0 w-80 h-80 bg-cyan-500 opacity-20 blur-3xl rounded-full"></div>
+      {/* ബോക്സ് ഇല്ലാത്ത മെയിൻ ഉള്ളടക്കം */}
+      <div className="w-full max-w-xl text-center z-10">
 
-      
-      {/* Main Content */}
-      <div className="flex items-center justify-center min-h-screen px-4 pt-24">
-
-        <section className="w-full max-w-md">
-
-          <div className="bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl shadow-2xl p-8 text-center">
-
-            {/* Profile Image */}
-            <div className="flex justify-center mb-5">
-
-              <img
-                className="w-24 h-24 rounded-full object-cover border-4 border-cyan-400 shadow-[0_0_30px_rgba(34,211,238,0.6)] hover:scale-105 transition duration-500"
-                src="/image/image.jpeg"
-                alt="Anakha"
-              />
-
-            </div>
-
-            {/* Name */}
-            <h1 className="text-4xl font-extrabold tracking-wide mb-3 bg-gradient-to-r from-cyan-400 to-pink-500 bg-clip-text text-transparent">
-              Anakha A V
-            </h1>
-
-            {/* Typing Text */}
-            <h2 className="text-cyan-300 text-lg font-medium mb-5 animate-pulse">
-              Future Software Engineer
-            </h2>
-
-            {/* Description */}
-            <p className="text-gray-300 text-base leading-relaxed">
-              Software Engineering Student passionate about
-              building modern web applications and creating
-              beautiful user experiences using React and
-              Tailwind CSS.
-            </p>
-
-            {/* Buttons */}
-            <div className="mt-8 flex justify-center gap-4">
-
-              <button className="bg-gradient-to-r from-cyan-500 to-blue-500 hover:scale-105 transition duration-300 px-6 py-3 rounded-full font-semibold shadow-lg">
-                Login
-              </button>
-
-              <button className="border border-pink-400 hover:bg-pink-500 hover:text-white transition duration-300 px-6 py-3 rounded-full font-semibold">
-                Portfolio
-              </button>
-
-            </div>
-
+        {/* പ്രൊഫൈൽ ഇമേജ് (Pink/Purple ഗ്ലോയോട് കൂടി) */}
+        <div className="flex justify-center mb-6">
+          <div className="relative group">
+            <div className="absolute inset-0 bg-gradient-to-r from-fuchsia-500 to-violet-500 rounded-full blur-xl opacity-40 group-hover:opacity-70 transition duration-500"></div>
+            <img
+              className="w-28 h-28 rounded-full object-cover border-4 border-white/20 relative z-10 hover:scale-105 transition duration-500 shadow-2xl"
+              src="/image/image.jpeg"
+              alt="Anakha"
+            />
           </div>
+        </div>
 
-        </section>
+        {/* Name (Pink-Violet Gradient Text) */}
+        <h1 className="text-4xl md:text-5xl font-black tracking-wide mb-3 bg-gradient-to-r from-fuchsia-300 via-pink-100 to-violet-300 bg-clip-text text-transparent drop-shadow-sm">
+          Anakha A V
+        </h1>
+
+        {/* Typing Text */}
+        <h2 className="text-fuchsia-300 text-xl font-semibold mb-6 tracking-wide animate-pulse">
+          Future Software Engineer
+        </h2>
+
+        {/* Description */}
+        <p className="text-purple-100/90 text-base md:text-lg leading-relaxed max-w-md mx-auto drop-shadow">
+          Software Engineering Student passionate about
+          building modern web applications and creating
+          beautiful user experiences using React and
+          Tailwind CSS.
+        </p>
+
+        {/* Buttons */}
+        <div className="mt-10 flex justify-center gap-5">
+          {/* Login Button (Pink-Purple Gradient) */}
+          <button className="bg-gradient-to-r from-fuchsia-500 to-violet-500 hover:scale-105 active:scale-95 transition duration-300 px-8 py-3.5 rounded-full font-bold shadow-lg shadow-black/40 text-white w-36">
+            Login
+          </button>
+          {/* Portfolio Button */}
+          <button className="bg-white/5 hover:bg-white/10 active:scale-95 border border-white/20 transition duration-300 px-8 py-3.5 rounded-full font-semibold backdrop-blur-sm w-36">
+            Portfolio
+          </button>
+        </div>
 
       </div>
     </div>
@@ -69,4 +60,3 @@ function Home() {
 }
 
 export default Home;
-
